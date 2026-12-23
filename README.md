@@ -1,4 +1,7 @@
-![Pixel art of a dual-monitor desk and a cat looking out at a spiral galaxy and a ringed planet](galaxy.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sumit4689/Sumit4689/main/galaxy.png">
+  <img src="galaxy.gif" width="100%" alt="Pixel art of a dual-monitor desk and a cat looking out at a spiral galaxy and a ringed planet">
+</picture>
 
 ## Hi, I’m Sumit
 
